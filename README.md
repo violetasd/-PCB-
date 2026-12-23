@@ -20,7 +20,7 @@
 
 下载成功后，会获得类似下面的 ZIP 压缩包。
 
-![Gerber 制版文件 ZIP 压缩包](images/01-gerber-zip.png)
+![Gerber 制版文件 ZIP 压缩包](01-gerber-zip.png)
 
 > 如果无法访问 GitHub，可以私信我获取 Gerber 文件。下单时直接上传 ZIP 压缩包，不需要解压，也不需要下载 Source code。
 
@@ -28,17 +28,17 @@
 
 进入嘉立创官网，在首页找到 **PCB 免费打样券** 入口。
 
-![嘉立创 PCB 免费打样券领取入口](images/02-coupon-entry.png)
+![嘉立创 PCB 免费打样券领取入口](02-coupon-entry.png)
 
 根据所选作品的推荐工艺领取对应优惠券：
 
 ### OSP 打样券
 
-![OSP 打样券示例](images/03-osp-coupon.png)
+![OSP 打样券示例](03-osp-coupon.png)
 
 ### 沉金打样券
 
-![沉金打样券示例](images/04-enig-coupon.png)
+![沉金打样券示例](04-enig-coupon.png)
 
 需要金色金属光泽的作品，请按照作品说明选择沉金工艺，而不是 OSP。
 
@@ -52,7 +52,7 @@
 2. 点击 **上传 PCB/FPC 下单**，选择刚刚下载的 Gerber ZIP 压缩包。
 3. 等待文件解析完成后，点击 **立即下单**。
 
-![上传 Gerber 文件及立即下单的位置](images/05-upload-gerber.png)
+![上传 Gerber 文件及立即下单的位置](05-upload-gerber.png)
 
 ### 4.2 设置下单参数
 
